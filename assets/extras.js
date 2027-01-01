@@ -91,16 +91,8 @@ window.CONTENT.mistakes = [
     right: "$d = \\dfrac{|ax_{1} + by_{1} + c|}{\\sqrt{a^{2} + b^{2}}}$, always positive",
     why: "Distance is a length, so the absolute value is part of the formula. Dropping it is the standard mistake in the tangency questions, where the distance is set equal to the radius."
   },
-  {
-    wrong: "In Cramer's rule, $x = \\dfrac{\\Delta}{\\Delta_{x}}$",
-    right: "$x = \\dfrac{\\Delta_{x}}{\\Delta}$",
-    why: "The determinant of the system stays underneath, and the column that was replaced goes on top. Swapping them is invisible when both come out equal and fatal when they do not."
-  },
-  {
-    wrong: "If $2 + 3i$ is a root, that is the only complex root",
-    right: "Its conjugate $2 - 3i$ is also a root",
-    why: "A polynomial with real coefficients always has complex roots in conjugate pairs. That second root is what lets you divide it out and reach the real roots."
-  },
+  
+  
   {
     wrong: "$\\lim\\limits_{x \\to 2} \\dfrac{1}{(x - 2)^{2}} = -\\infty$ from one side",
     right: "It is $+\\infty$ from both sides, because the square is never negative",
