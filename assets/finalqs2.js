@@ -32,6 +32,8 @@ window.FINALQS.parts.push(
       {
         n: "3",
         q: "Find the equation of the circle whose centre is $(3, -5)$ and whose radius equals the radius of the circle $x^{2} + y^{2} - 8x + 4y - 29 = 0$.",
+          fig: FIG.frame({ minx: -5, maxx: 11, miny: -13, maxy: 3, step: 1, items: [FIG.circle({ cx: 3, cy: -5, r: 7, radiusTo: [10, -5], radiusLabel: "r = 7", centreLabel: "(3, −5)" })] }),
+          figCap: "The radius comes from the first circle, r = √(16 + 4 + 29) = 7, and the new circle is drawn with centre (3, −5).",
         sol: [
           { t: "p", x: "Read the second circle: $2g = -8$ so $g = -4$, $2f = 4$ so $f = 2$, and $c = -29$. Its centre is $(4, -2)$ and its radius is" },
           { t: "f", x: "$r = \\sqrt{g^{2} + f^{2} - c} = \\sqrt{16 + 4 + 29} = \\sqrt{49} = 7$" },
@@ -58,6 +60,8 @@ window.FINALQS.parts.push(
       {
         n: "5",
         q: "Show that $x^{2} - xy - 6y^{2} - 3x + 14y - 4 = 0$ represents a pair of lines, then find the equation of each line. Then evaluate $\\lim\\limits_{x \\to \\infty}\\left(\\sqrt{x^{2} + x} - x\\right)$.",
+          fig: FIG.frame({ minx: -4, maxx: 8, miny: -3, maxy: 6, step: 1, items: [FIG.line({ m: 1/3, b: 1/3, minx: -4, maxx: 8 }), FIG.line({ m: -0.5, b: 2, minx: -4, maxx: 8 }), FIG.dot([2, 1], "#c08a2e"), FIG.text([2, 1], "(2, 1)", "#c08a2e", 0.5, -0.9), FIG.text([-3.6, 1.4], "x − 3y + 1 = 0", "#0f766e", 0, 0), FIG.text([3.4, 1.2], "x + 2y − 4 = 0", "#c08a2e", 0, 0)] }),
+          figCap: "The quadratic splits into x − 3y + 1 = 0 and x + 2y − 4 = 0, which cross at (2, 1).",
         sol: [
           { t: "p", x: "Try the factorisation $(x - 3y + a)(x + 2y + b)$, which gives the right quadratic part: $x^{2} - xy - 6y^{2}$." },
           { t: "p", x: "Expanding and comparing: the $x$ coefficient is $a + b = -3$, the $y$ coefficient is $2a - 3b = 14$, and the constant is $ab = -4$." },
@@ -158,6 +162,8 @@ window.FINALQS.parts.push(
       {
         n: "3 (i)",
         q: "Find the values of $k$ such that the line $3x + 4y = k$ touches the circle $x^{2} + y^{2} = 10x$.",
+          fig: FIG.frame({ minx: -4, maxx: 12, miny: -8, maxy: 8, step: 1, items: [FIG.circle({ cx: 5, cy: 0, r: 5, radiusTo: [5, 5], radiusLabel: "r = 5", centreLabel: "(5, 0)" }), FIG.line({ m: -0.75, b: 10, minx: -4, maxx: 12 }), FIG.line({ m: -0.75, b: -2.5, minx: -4, maxx: 12 }), FIG.text([6.8, 6.4], "k = 40", "#0f766e", 0, 0), FIG.text([-3.6, -1.4], "k = −10", "#c08a2e", 0, 0)] }),
+          figCap: "The circle has centre (5, 0) and radius 5; the two tangents of slope −3/4 give k = 40 and k = −10.",
         sol: [
           { t: "p", x: "Complete the square on the circle: $x^{2} - 10x + y^{2} = 0$, so $(x - 5)^{2} + y^{2} = 25$. Centre $(5, 0)$ and radius 5." },
           { t: "p", x: "Tangency means the distance from the centre to the line equals the radius:" },
@@ -168,6 +174,8 @@ window.FINALQS.parts.push(
       {
         n: "3 (ii)",
         q: "Find the equation of the line passing through the point of intersection of the lines $3x + 2y = 6$ and $5x - 4y = 32$, and perpendicular to the line $4x + 3y = 10$.",
+          fig: FIG.frame({ minx: -3, maxx: 9, miny: -9, maxy: 4, step: 1, items: [FIG.line({ m: -1.5, b: 3, minx: -3, maxx: 9 }), FIG.line({ m: 1.25, b: -8, minx: -3, maxx: 9 }), FIG.line({ m: 0.75, b: -6, minx: -3, maxx: 9 }), FIG.dot([4, -3], "#c08a2e"), FIG.text([4, -3], "(4, −3)", "#c08a2e", 0.5, 1.6), FIG.text([5.4, -2.4], "3x − 4y = 24", "#0b4f4a", 0, 0)] }),
+          figCap: "The two given lines meet at (4, −3), and the required line goes through that point with slope 3/4.",
         sol: [
           { t: "p", x: "Solve the two lines together. Multiply the first by 2: $6x + 4y = 12$. Add it to the second:" },
           { t: "f", x: "$11x = 44 \\implies x = 4, \\qquad 3(4) + 2y = 6 \\implies y = -3$" },
@@ -222,6 +230,8 @@ window.FINALQS.parts.push(
       {
         n: "1 (c)",
         q: "Show that $2x^{2} - 3xy + y^{2} - 3x + y - 2 = 0$ represents a pair of straight lines, then find the equation of each line and the angle between them.",
+          fig: FIG.frame({ minx: -6, maxx: 4, miny: -9, maxy: 2, step: 1, items: [FIG.line({ m: 2, b: 1, minx: -6, maxx: 4 }), FIG.line({ m: 1, b: -2, minx: -6, maxx: 4 }), FIG.dot([-3, -5], "#c08a2e"), FIG.text([-3, -5], "(−3, −5)", "#c08a2e", 0, 1.6), FIG.text([-1.6, 1.2], "y = 2x + 1", "#0f766e", 0, 0), FIG.text([1.4, -0.8], "y = x − 2", "#c08a2e", 0, 0)] }),
+          figCap: "The pair splits into y = 2x + 1 and y = x − 2, crossing at (−3, −5); the angle between them has tan θ = 1/3.",
         sol: [
           { t: "p", x: "Try $(2x - y + a)(x - y + b)$, which reproduces the quadratic part $2x^{2} - 3xy + y^{2}$." },
           { t: "p", x: "Expanding and comparing: the $x$ coefficient is $2b + a = -3$, the $y$ coefficient is $-(a + b) = 1$, so $a + b = -1$, and the constant is $ab = -2$." },
@@ -269,6 +279,8 @@ window.FINALQS.parts.push(
       {
         n: "2 (d)",
         q: "Find the perpendicular distance from the point $(-5, 0)$ to the line $x + 3y - 1 = 0$.",
+          fig: FIG.frame({ minx: -7, maxx: 3, miny: -2, maxy: 5, step: 1, items: [FIG.line({ m: -1/3, b: 1/3, minx: -7, maxx: 3 }), FIG.dot([-5, 0], "#b0392f"), FIG.text([-5, 0], "(−5, 0)", "#b0392f", 1, 1.6), FIG.dashed([-5, 0], [-4.4, 1.8], "#c08a2e", "3√10 / 5", [-4.2, 1.1])] }),
+          figCap: "The perpendicular from (−5, 0) to x + 3y − 1 = 0 measures 3√10/5.",
         sol: [
           { t: "f", x: "$d = \\dfrac{|1(-5) + 3(0) - 1|}{\\sqrt{1 + 9}} = \\dfrac{6}{\\sqrt{10}} = \\dfrac{3\\sqrt{10}}{5}$" },
           { t: "p", x: "Numerically that is about $1.897$. The rationalised form $\\dfrac{3\\sqrt{10}}{5}$ is the one to give." }
@@ -277,6 +289,8 @@ window.FINALQS.parts.push(
       {
         n: "2 (e)",
         q: "In what ratio does the point $(1, 2)$ divide the segment joining $(-4, 5)$ and $(11, -4)$? Determine whether it is internal or external.",
+          fig: FIG.frame({ minx: -6, maxx: 13, miny: -6, maxy: 7, step: 1, items: [FIG.seg([-4, 5], [11, -4], "#0f766e"), FIG.dot([-4, 5], "#0b4f4a"), FIG.dot([11, -4], "#0b4f4a"), FIG.dot([1, 2], "#c08a2e"), FIG.text([1, 2], "(1, 2)", "#c08a2e", 0.5, -0.9), FIG.text([-4, 5], "(−4, 5)", "#0b4f4a", 1, -0.8), FIG.text([11, -4], "(11, −4)", "#0b4f4a", 1, 1.6)] }),
+          figCap: "(1, 2) sits on the segment, one part to two parts from the two ends: an internal division in the ratio 1 : 2.",
         sol: [
           { t: "p", x: "First check the point is on the segment at all. The slope from $(-4, 5)$ to $(11, -4)$ is $\\dfrac{-4 - 5}{11 + 4} = -\\dfrac{3}{5}$, and the slope from $(-4, 5)$ to $(1, 2)$ is $\\dfrac{2 - 5}{1 + 4} = -\\dfrac{3}{5}$. Equal, so the three points are collinear." },
           { t: "p", x: "Let the ratio be $m : n$ from $(-4, 5)$ towards $(11, -4)$. The section formula on the $x$-coordinates:" },

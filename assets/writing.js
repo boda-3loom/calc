@@ -125,6 +125,8 @@ window.WRITING = {
       questions: [
         {
           q: "Find the equation of the line through $(3, -2)$ perpendicular to $2x - 3y + 4 = 0$.",
+          fig: FIG.frame({ minx: -2, maxx: 6, miny: -5, maxy: 3, step: 1, items: [FIG.line({ m: 2/3, b: 4/3, minx: -2, maxx: 6 }), FIG.line({ m: -1.5, b: 2.5, minx: -2, maxx: 6 }), FIG.dot([3, -2], "#c08a2e"), FIG.text([3, -2], "(3, −2)", "#c08a2e", 1, 1.6), FIG.text([-1.8, 0.4], "2x − 3y + 4 = 0", "#0f766e", 0, 0)] }),
+          figCap: "The given line has slope 2/3, so the perpendicular through (3, −2) has slope −3/2.",
           b: [
             { t: "p", x: "The slope of the given line: solve for $y$, giving $y = \\dfrac{2}{3}x + \\dfrac{4}{3}$, so its slope is $\\dfrac{2}{3}$." },
             { t: "p", x: "A perpendicular line has the negative reciprocal slope: $m = -\\dfrac{3}{2}$." },
@@ -135,6 +137,8 @@ window.WRITING = {
         },
         {
           q: "Find the distance between the parallel lines $3x + 4y = 7$ and $3x + 4y = 17$.",
+          fig: FIG.frame({ minx: -2, maxx: 6, miny: -1, maxy: 6, step: 1, items: [FIG.line({ m: -0.75, b: 1.75, minx: -2, maxx: 6 }), FIG.line({ m: -0.75, b: 4.25, minx: -2, maxx: 6 }), FIG.dashed([1, 2.5], [2.2, 2.5], "#c08a2e", "d = 2", [1.6, 2.5])] }),
+          figCap: "Two parallel lines with the same coefficients: the gap between them is 2.",
           b: [
             { t: "p", x: "For two parallel lines written with the same coefficients, the distance is the difference of the constants over the square root of the sum of squares:" },
             { t: "f", x: "$d = \\dfrac{|c_{2} - c_{1}|}{\\sqrt{a^{2} + b^{2}}} = \\dfrac{|17 - 7|}{\\sqrt{9 + 16}} = \\dfrac{10}{5} = 2$" },
@@ -143,6 +147,8 @@ window.WRITING = {
         },
         {
           q: "Find the centre and the radius of the circle $x^{2} + y^{2} - 6x + 8y - 11 = 0$.",
+          fig: FIG.frame({ minx: -4, maxx: 10, miny: -11, maxy: 3, step: 1, items: [FIG.circle({ cx: 3, cy: -4, r: 6, radiusTo: [9, -4], radiusLabel: "r = 6", centreLabel: "(3, −4)" })] }),
+          figCap: "Centre (3, −4) and radius 6, read off the completed square.",
           b: [
             { t: "p", x: "Match with $x^{2} + y^{2} + 2gx + 2fy + c = 0$: here $2g = -6$ so $g = -3$, $2f = 8$ so $f = 4$, and $c = -11$." },
             { t: "f", x: "$\\text{centre} = (-g, -f) = (3, -4), \\qquad r = \\sqrt{g^{2} + f^{2} - c} = \\sqrt{9 + 16 + 11} = 6$" },
@@ -151,6 +157,8 @@ window.WRITING = {
         },
         {
           q: "Find the equation of the circle whose diameter is the segment joining $A(1, 2)$ and $B(5, 8)$.",
+          fig: FIG.frame({ minx: -1, maxx: 7, miny: 0, maxy: 10, step: 1, items: [FIG.circle({ cx: 3, cy: 5, r: 3.606, centreLabel: "(3, 5)" }), FIG.seg([1, 2], [5, 8], "#c08a2e"), FIG.dot([1, 2], "#0b4f4a"), FIG.dot([5, 8], "#0b4f4a"), FIG.text([1, 2], "A(1, 2)", "#0b4f4a", 1, 1.6), FIG.text([5, 8], "B(5, 8)", "#0b4f4a", 0, -0.9)] }),
+          figCap: "The midpoint of AB is the centre, and half of AB is the radius.",
           b: [
             { t: "p", x: "The centre is the midpoint of the diameter:" },
             { t: "f", x: "$C = \\left(\\dfrac{1 + 5}{2}, \\dfrac{2 + 8}{2}\\right) = (3, 5)$" },
@@ -163,6 +171,8 @@ window.WRITING = {
         },
         {
           q: "Show that the line $2x + y = 5$ touches the circle $x^{2} + y^{2} = 5$, and find the point of contact.",
+          fig: FIG.frame({ minx: -4, maxx: 6, miny: -3, maxy: 6, step: 1, items: [FIG.circle({ cx: 0, cy: 0, r: 2.236, centre: false }), FIG.line({ m: -2, b: 5, minx: -4, maxx: 6 }), FIG.dashed([0, 0], [2, 1], "#c08a2e"), FIG.dot([2, 1], "#c08a2e"), FIG.text([2, 1], "(2, 1)", "#c08a2e", 0, -0.9)] }),
+          figCap: "The distance from the centre to the line equals the radius, so the line touches at (2, 1).",
           b: [
             { t: "p", x: "The circle has centre $(0, 0)$ and radius $\\sqrt{5}$. The line is $2x + y - 5 = 0$." },
             { t: "f", x: "$d = \\dfrac{|2(0) + (0) - 5|}{\\sqrt{4 + 1}} = \\dfrac{5}{\\sqrt{5}} = \\sqrt{5}$" },
@@ -173,6 +183,8 @@ window.WRITING = {
         },
         {
           q: "Find the equation of the pair of lines through the origin with slopes $2$ and $-3$.",
+          fig: FIG.frame({ minx: -3, maxx: 3, miny: -6, maxy: 6, step: 1, items: [FIG.pair({ minx: -3, maxx: 3, lines: [{ m: 2 }, { m: -3, c: "#c08a2e" }] }), FIG.text([1.4, 4.4], "y = 2x", "#0f766e", 0, 0), FIG.text([1.6, -4.4], "y = −3x", "#c08a2e", 0, 0)] }),
+          figCap: "The pair is (y − 2x)(y + 3x) = 0, which multiplies out to y² + xy − 6x² = 0.",
           b: [
             { t: "p", x: "A line through the origin of slope $m$ is $y = mx$, that is $y - mx = 0$. The pair is the product of the two:" },
             { t: "f", x: "$(y - 2x)(y + 3x) = 0$" },
@@ -183,6 +195,8 @@ window.WRITING = {
         },
         {
           q: "Find the acute angle between the two lines $x^{2} - 5xy + 6y^{2} = 0$.",
+          fig: FIG.frame({ minx: -3, maxx: 3, miny: -6, maxy: 6, step: 1, items: [FIG.pair({ minx: -3, maxx: 3, lines: [{ m: 3 }, { m: 2, c: "#c08a2e" }] }), FIG.text([1.1, 4.6], "y = 3x", "#0f766e", 0, 0), FIG.text([1.7, 3.4], "y = 2x", "#c08a2e", 0, 0)] }),
+          figCap: "The pair splits into y = 3x and y = 2x, two close lines, which is why the angle is small.",
           b: [
             { t: "p", x: "Read the coefficients against $ax^{2} + 2hxy + by^{2} = 0$: $a = 1$, $2h = -5$ so $h = -\\dfrac{5}{2}$, and $b = 6$." },
             { t: "f", x: "$\\tan\\theta = \\dfrac{2\\sqrt{h^{2} - ab}}{|a + b|} = \\dfrac{2\\sqrt{\\dfrac{25}{4} - 6}}{7} = \\dfrac{2 \\cdot \\dfrac{1}{2}}{7} = \\dfrac{1}{7}$" },
@@ -192,6 +206,8 @@ window.WRITING = {
         },
         {
           q: "For the parabola $y^{2} = 8x$, find the focus, the directrix, the length of the latus rectum, and the two ends of the latus rectum.",
+          fig: FIG.frame({ minx: -6, maxx: 10, miny: -8, maxy: 8, step: 2, items: [FIG.parabola({ a: 2, tMax: 1.9 }), FIG.dot([2, 0], "#c08a2e"), FIG.text([2, 0], "focus (2, 0)", "#c08a2e", 0.5, -0.9), FIG.dashed([-2, -7], [-2, 7], "#b0392f", "x = −2", [-2, 6.4]), FIG.seg([2, -4], [2, 4], "#0b4f4a"), FIG.text([2, 4], "latus rectum 8", "#0b4f4a", 0.5, -0.9)] }),
+          figCap: "Here 4a = 8, so a = 2: focus (2, 0), directrix x = −2, and the latus rectum through the focus has length 8.",
           b: [
             { t: "p", x: "Compare with $y^{2} = 4ax$: $4a = 8$, so $a = 2$, and the parabola opens to the right." },
             { t: "f", x: "$\\text{focus } (2, 0), \\qquad \\text{directrix } x = -2, \\qquad \\text{latus rectum } = 4a = 8$" },
@@ -202,6 +218,8 @@ window.WRITING = {
         },
         {
           q: "Find the equation of the parabola with its vertex at the origin and its axis along the $x$-axis, passing through the point $(4, 8)$.",
+          fig: FIG.frame({ minx: -6, maxx: 10, miny: -9, maxy: 9, step: 2, items: [FIG.parabola({ a: 4, tMax: 1.5 }), FIG.dot([4, 8], "#c08a2e"), FIG.text([4, 8], "(4, 8)", "#c08a2e", 0, -0.9), FIG.dot([4, 0], "#0b4f4a"), FIG.text([4, 0], "focus (4, 0)", "#0b4f4a", 0, 1.6)] }),
+          figCap: "The curve has to pass through (4, 8), which forces 4a = 16: the parabola is y² = 16x with focus (4, 0).",
           b: [
             { t: "p", x: "With the vertex at the origin and the axis along $x$, the parabola is $y^{2} = 4ax$ if it opens to the right, and $y^{2} = -4ax$ if it opens to the left." },
             { t: "p", x: "The point $(4, 8)$ has a positive $x$, so the parabola opens to the right and we use $y^{2} = 4ax$." },
@@ -212,6 +230,8 @@ window.WRITING = {
         },
         {
           q: "For the ellipse $25x^{2} + 9y^{2} = 225$, find the centre, the lengths of the axes, the vertices, the foci and the eccentricity.",
+          fig: FIG.frame({ minx: -6, maxx: 6, miny: -6, maxy: 6, step: 1, items: [FIG.ellipse({ cx: 0, cy: 0, a: 3, b: 5, dots: [{ p: [0, -4], c: "#c08a2e", t: "focus" }, { p: [0, 4], c: "#c08a2e" }, { p: [0, -5], c: "#0b4f4a" }, { p: [0, 5], c: "#0b4f4a" }, { p: [3, 0], c: "#9fb3ae" }, { p: [-3, 0], c: "#9fb3ae" }] }), FIG.text([0, 5.6], "a = 5, b = 3, c = 4, e = 0.8", "#22302d", 0, 0)] }),
+          figCap: "Divided by 225 the ellipse is x²/9 + y²/25 = 1: major axis 10 vertical, minor axis 6, foci (0, ±4), e = 0.8.",
           b: [
             { t: "p", x: "Divide by 225 to put it in standard form:" },
             { t: "f", x: "$\\dfrac{x^{2}}{9} + \\dfrac{y^{2}}{25} = 1$" },

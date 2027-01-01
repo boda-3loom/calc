@@ -1087,6 +1087,7 @@
         var item = el("div", "qitem");
         item.appendChild(el("div", "qtxt", '<span class="qn">' + esc(q.n) + ".</span>" + fmt(q.q)));
         if (q.tbl) item.appendChild(fqTable(q.tbl));
+        var qfq = qFigure(q); if (qfq) item.appendChild(qfq);
 
         if (!q.o) {
           var wbtn = el("button", "btn btn-line wq-toggle", "عرض الإجابة · Show the answer");
@@ -1232,6 +1233,7 @@
         btn.innerHTML = '<svg class="wq-chev" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5.5l7 6.5-7 6.5"/></svg><span>عرض الإجابة</span>';
         top.appendChild(btn);
         card.appendChild(top);
+        var wfig = qFigure(item); if (wfig) card.appendChild(wfig);
 
         var sol = el("div", "wq-sol");
         sol.hidden = true;
