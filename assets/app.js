@@ -1028,7 +1028,7 @@
     head.innerHTML =
       '<span class="kicker">His own papers</span>' +
       "<h1>Midterm Questions</h1>" +
-      '<div class="en">' + FQ.length + " papers · " + fqTotalCount().total + " questions</div>" +
+      '<div class="en">' + FQ.length + (FQ.length === 1 ? " paper · " : " papers · ") + fqTotalCount().total + " questions</div>" +
       "<p>" + fmt(FQM.lede || "") + "</p>" +
       '<p class="ar-inline" dir="rtl" lang="ar">' + fmt(FQM.ar || "") + "</p>";
     main.appendChild(head);
