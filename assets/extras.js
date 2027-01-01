@@ -8,7 +8,11 @@ window.CONTENT.capsule = {
     { n: "Degrees and radians", v: "$180^{\\circ} = \\pi$ rad , $1^{\\circ} = \\dfrac{\\pi}{180}$ rad , $1$ rad $= 57.2958^{\\circ}$" },
     { n: "Standard angles", v: "$\\sin 30^{\\circ} = \\dfrac{1}{2}$ , $\\cos 30^{\\circ} = \\dfrac{\\sqrt{3}}{2}$ , $\\tan 30^{\\circ} = \\dfrac{1}{\\sqrt{3}}$" },
     { n: "The same in radians", v: "$\\sin\\dfrac{\\pi}{6} = \\dfrac{1}{2}$ , $\\cos\\dfrac{\\pi}{6} = \\dfrac{\\sqrt{3}}{2}$ , $\\sin\\dfrac{\\pi}{4} = \\cos\\dfrac{\\pi}{4} = \\dfrac{\\sqrt{2}}{2}$" },
-    { n: "The 45 and 60 triangles", v: "$\\tan 45^{\\circ} = 1$ , $\\tan 60^{\\circ} = \\sqrt{3}$ , $\\sin 60^{\\circ} = \\dfrac{\\sqrt{3}}{2}$" }
+    { n: "The 45 and 60 triangles", v: "$\\tan 45^{\\circ} = 1$ , $\\tan 60^{\\circ} = \\sqrt{3}$ , $\\sin 60^{\\circ} = \\dfrac{\\sqrt{3}}{2}$" },
+    { n: "π squared and e squared", v: "$\\pi^{2} = 9.8696$ , $e^{2} = 7.3891$ , $\\dfrac{1}{\\pi} = 0.3183$" },
+    { n: "More logarithms", v: "$\\ln 3 = 1.0986$ , $\\ln 5 = 1.6094$ , $\\log_{10}e = 0.4343$ , $e^{0.6931} = 2$" },
+    { n: "Roots you meet in the conics", v: "$\\sqrt{6} = 2.44949$ , $\\sqrt{7} = 2.64575$ , $\\sqrt{10} = 3.16228$ , $\\sqrt{13} = 3.60555$ , $2\\sqrt{6} = 4.89898$" },
+    { n: "Powers of e", v: "$e^{1} = 2.71828$ , $e^{-1} = 0.36788$ , $e^{2} = 7.38906$ , $e^{0} = 1$" }
   ],
   formulas: [
     { n: "Derivative from the definition", v: "$f'(x) = \\lim\\limits_{h \\to 0} \\dfrac{f(x + h) - f(x)}{h}$" },
@@ -25,7 +29,28 @@ window.CONTENT.capsule = {
     { n: "The ellipse", v: "$\\dfrac{x^{2}}{a^{2}} + \\dfrac{y^{2}}{b^{2}} = 1$ , $b^{2} = a^{2}(1 - e^{2})$" },
     { n: "Pythagoras in trigonometry", v: "$\\sin^{2}x + \\cos^{2}x = 1$ , $1 + \\tan^{2}x = \\sec^{2}x$ , $1 + \\cot^{2}x = \\csc^{2}x$" },
     { n: "Double angle", v: "$\\sin 2x = 2\\sin x\\cos x$ , $\\cos 2x = \\cos^{2}x - \\sin^{2}x = 1 - 2\\sin^{2}x = 2\\cos^{2}x - 1$" },
-    { n: "The e limits", v: "$\\lim\\limits_{x \\to \\infty}\\left(1 + \\dfrac{1}{x}\\right)^{x} = e \\qquad \\lim\\limits_{x \\to 0}\\dfrac{\\sin x}{x} = 1$" }
+    { n: "The e limits", v: "$\\lim\\limits_{x \\to \\infty}\\left(1 + \\dfrac{1}{x}\\right)^{x} = e \\qquad \\lim\\limits_{x \\to 0}\\dfrac{\\sin x}{x} = 1$" },
+    { n: "Derivatives of the trigonometric functions", v: "$(\\sin u)' = \\cos u\\,u'$ , $(\\cos u)' = -\\sin u\\,u'$ , $(\\tan u)' = \\sec^{2}u\\,u'$" },
+    { n: "The other three", v: "$(\\cot u)' = -\\csc^{2}u\\,u'$ , $(\\sec u)' = \\sec u\\tan u\\,u'$ , $(\\csc u)' = -\\csc u\\cot u\\,u'$" },
+    { n: "Logarithm and exponential", v: "$(\\ln u)' = \\dfrac{u'}{u}$ , $(e^{u})' = e^{u}u'$ , $(a^{u})' = a^{u}\\ln a\\,u'$" },
+    { n: "Derivatives of the inverse trigonometric functions", v: "$(\\sin^{-1}u)' = \\dfrac{u'}{\\sqrt{1 - u^{2}}}$ , $(\\cos^{-1}u)' = \\dfrac{-u'}{\\sqrt{1 - u^{2}}}$ , $(\\tan^{-1}u)' = \\dfrac{u'}{1 + u^{2}}$" },
+    { n: "Hyperbolic functions and their derivatives", v: "$\\sinh u = \\dfrac{e^{u} - e^{-u}}{2}$ , $\\cosh u = \\dfrac{e^{u} + e^{-u}}{2}$ , $(\\sinh u)' = \\cosh u\\,u'$ , $(\\cosh u)' = \\sinh u\\,u'$ , $(\\tanh u)' = \\operatorname{sech}^{2}u\\,u'$" },
+    { n: "Hyperbolic identities", v: "$\\cosh^{2}u - \\sinh^{2}u = 1$ , $\\sinh 2u = 2\\sinh u\\cosh u$ , $\\cosh 2u = \\cosh^{2}u + \\sinh^{2}u$" },
+    { n: "Inverse hyperbolic derivatives", v: "$(\\sinh^{-1}u)' = \\dfrac{u'}{\\sqrt{u^{2} + 1}}$ , $(\\cosh^{-1}u)' = \\dfrac{u'}{\\sqrt{u^{2} - 1}}$ , $(\\tanh^{-1}u)' = \\dfrac{u'}{1 - u^{2}}$" },
+    { n: "The integration table", v: "$\\displaystyle\\int \\sin u\\,du = -\\cos u + C$ , $\\displaystyle\\int \\cos u\\,du = \\sin u + C$ , $\\displaystyle\\int \\sec^{2}u\\,du = \\tan u + C$ , $\\displaystyle\\int \\csc^{2}u\\,du = -\\cot u + C$" },
+    { n: "Secant and cosecant", v: "$\\displaystyle\\int \\sec u\\,du = \\ln|\\sec u + \\tan u| + C$ , $\\displaystyle\\int \\csc u\\,du = \\ln|\\csc u - \\cot u| + C = \\ln\\left|\\tan\\dfrac{u}{2}\\right| + C$" },
+    { n: "Tangent and cotangent", v: "$\\displaystyle\\int \\tan u\\,du = \\ln|\\sec u| + C$ , $\\displaystyle\\int \\cot u\\,du = \\ln|\\sin u| + C$" },
+    { n: "Two inverse forms", v: "$\\displaystyle\\int \\dfrac{du}{a^{2} + u^{2}} = \\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a} + C$ , $\\displaystyle\\int \\dfrac{du}{\\sqrt{a^{2} - u^{2}}} = \\sin^{-1}\\dfrac{u}{a} + C$" },
+    { n: "L'Hôpital's rule", v: "$\\lim\\limits_{x \\to a}\\dfrac{f(x)}{g(x)} = \\lim\\limits_{x \\to a}\\dfrac{f'(x)}{g'(x)}$ , used only when the first substitution gives $\\dfrac{0}{0}$ or $\\dfrac{\\infty}{\\infty}$" },
+    { n: "The straight line", v: "$y = mx + c$ , $y - y_{1} = m(x - x_{1})$ , $\\dfrac{x}{a} + \\dfrac{y}{b} = 1$ , $\\dfrac{x - x_{1}}{x_{2} - x_{1}} = \\dfrac{y - y_{1}}{y_{2} - y_{1}}$" },
+    { n: "Slope, parallel, perpendicular", v: "$m = \\dfrac{y_{2} - y_{1}}{x_{2} - x_{1}}$ , parallel when $m_{1} = m_{2}$ , perpendicular when $m_{1}m_{2} = -1$" },
+    { n: "Angle between two lines", v: "$\\tan\\theta = \\left|\\dfrac{m_{1} - m_{2}}{1 + m_{1}m_{2}}\\right|$ , and for $ax^{2} + 2hxy + by^{2} = 0$ it is $\\dfrac{2\\sqrt{h^{2} - ab}}{a + b}$" },
+    { n: "The pair of lines", v: "$ax^{2} + 2hxy + by^{2} + 2gx + 2fy + c = 0$ represents a pair of lines when $abc + 2fgh - af^{2} - bg^{2} - ch^{2} = 0$" },
+    { n: "Slopes from the pair", v: "for $ax^{2} + 2hxy + by^{2} = 0$: $m_{1} + m_{2} = -\\dfrac{2h}{b}$ and $m_{1}m_{2} = \\dfrac{a}{b}$" },
+    { n: "The circle in general form", v: "$x^{2} + y^{2} + 2gx + 2fy + c = 0$ has centre $(-g, -f)$ and radius $\\sqrt{g^{2} + f^{2} - c}$" },
+    { n: "Tangents to a circle", v: "at $(x_{1}, y_{1})$ on $x^{2} + y^{2} = r^{2}$: $xx_{1} + yy_{1} = r^{2}$ ; the length of the tangent from $(x_{1}, y_{1})$ is $\\sqrt{x_{1}^{2} + y_{1}^{2} - r^{2}}$" },
+    { n: "The parabola", v: "$y^{2} = 4ax$: vertex $(0, 0)$, focus $(a, 0)$, directrix $x = -a$, latus rectum $4a$ ; $x^{2} = 4ay$ opens upward the same way" },
+    { n: "The ellipse", v: "$\\dfrac{x^{2}}{a^{2}} + \\dfrac{y^{2}}{b^{2}} = 1$ with $a > b$: $c^{2} = a^{2} - b^{2}$, foci $(\\pm c, 0)$, $e = \\dfrac{c}{a}$, latus rectum $\\dfrac{2b^{2}}{a}$" }
   ],
   extra: [
     { t: "h3", x: "Numbers worth keeping in your head" },
@@ -33,13 +58,13 @@ window.CONTENT.capsule = {
       t: "ul",
       x: [
         "The seven indeterminate forms: $\\dfrac{0}{0}$, $\\dfrac{\\infty}{\\infty}$, $\\infty - \\infty$, $0 \\times \\infty$, $1^{\\infty}$, $\\infty^{0}$, $0^{0}$.",
+        "L'Hôpital is only for $\\dfrac{0}{0}$ and $\\dfrac{\\infty}{\\infty}$. Put the number in first; if you get anything else, that number is the answer and differentiating is wrong.",
         "The degree rule at infinity: equal degrees give the ratio of the leading coefficients, top smaller gives zero, top larger gives infinity.",
-        "For a $3 \\times 3$ determinant, the sign pattern of the expansion is $+$, $-$, $+$ across the first row.",
-        "For a cubic $ax^{3} + bx^{2} + cx + d = 0$: the sum of the roots is $-\\dfrac{b}{a}$, the pairwise sum is $\\dfrac{c}{a}$, and the product is $-\\dfrac{d}{a}$.",
-        "For a quartic, the product of all four roots is $\\dfrac{e}{a}$, where $e$ is the constant term.",
-        "In Cramer's rule the unknown is the determinant with its own column replaced, divided by the determinant of the system: $x = \\dfrac{\\Delta_{x}}{\\Delta}$, never the other way round.",
+        "Differentiate and integrate the same function and the signs tell you which way you are going: $\\cos$ differentiates to $-\\sin$, and $\\sin$ integrates to $-\\cos$.",
         "The latus rectum of the parabola $y^{2} = 4ax$ has length $4a$, and it passes through the focus.",
-        "For the ellipse, $a$ is always the larger of the two denominators, and the foci lie on the axis that belongs to $a$."
+        "For the ellipse, $a$ is always the larger of the two denominators, and the foci lie on the axis that belongs to $a$.",
+        "A circle's radius comes from the general form with a minus: $\\sqrt{g^{2} + f^{2} - c}$. If the number under the root is negative there is no circle at all.",
+        "A pair of lines through the origin has no constant term. The moment the equation carries $x$ or $y$ to the first power alone, the lines have shifted off the origin and the equation needs the full condition."
       ]
     }
   ]
@@ -93,6 +118,16 @@ window.CONTENT.mistakes = [
   },
   
   
+  {
+    wrong: "L'Hôpital's rule applied to $\\lim\\limits_{x \\to 1}\\dfrac{x^{2} + 1}{x + 3} = \\lim\\limits_{x \\to 1}\\dfrac{2x}{1} = 2$",
+    right: "Put $x = 1$ in first: $\\dfrac{2}{4} = \\dfrac{1}{2}$, and there is nothing to differentiate",
+    why: "The rule only replaces a limit that is already $\\dfrac{0}{0}$ or $\\dfrac{\\infty}{\\infty}$. Used anywhere else it produces a number that has nothing to do with the question."
+  },
+  {
+    wrong: "$(\\ln x)' = \\dfrac{1}{x}$ so $\\displaystyle\\int \\dfrac{1}{x}\\,dx = \\ln x + C$ for every $x$",
+    right: "$\\displaystyle\\int \\dfrac{1}{x}\\,dx = \\ln|x| + C$",
+    why: "The absolute value is what makes the formula true on the negative side as well. It is also the difference between a correct answer and a lost mark in the substitution questions."
+  },
   {
     wrong: "$\\lim\\limits_{x \\to 2} \\dfrac{1}{(x - 2)^{2}} = -\\infty$ from one side",
     right: "It is $+\\infty$ from both sides, because the square is never negative",
