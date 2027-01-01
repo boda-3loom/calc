@@ -2,6 +2,8 @@ window.QUIZZES = window.QUIZZES || {};
 window.QUIZZES.ch10 = [
   {
     q: "The foci of the ellipse $\\dfrac{x^{2}}{25} + \\dfrac{y^{2}}{9} = 1$ are",
+    fig: FIG.frame({ minx: -7, maxx: 7, miny: -5, maxy: 5, step: 1, items: [FIG.ellipse({ cx: 0, cy: 0, a: 5, b: 3, dots: [{ p: [-4, 0], c: "#c08a2e", t: "focus" }, { p: [4, 0], c: "#c08a2e" }, { p: [-5, 0], c: "#0b4f4a" }, { p: [5, 0], c: "#0b4f4a" }] }), FIG.text([0, 4.2], "a = 5, b = 3, c = 4", "#22302d", 0, 0)] }),
+    figCap: "The major axis is horizontal with a = 5 and b = 3, so c = 4 and the foci are (±4, 0).",
     o: ["$(\\pm 4, 0)$", "$(\\pm 5, 0)$", "$(0, \\pm 4)$", "$(\\pm 3, 0)$"],
     a: 0,
     e: "Here $a^{2} = 25$ and $b^{2} = 9$, so $c^{2} = a^{2} - b^{2} = 16$ and $c = 4$. The larger denominator is under $x^{2}$, so the major axis is horizontal and the foci are $(\\pm 4, 0)$."
@@ -26,12 +28,16 @@ window.QUIZZES.ch10 = [
   },
   {
     q: "For the ellipse $\\dfrac{x^{2}}{16} + \\dfrac{y^{2}}{25} = 1$, the foci are",
+    fig: FIG.frame({ minx: -6, maxx: 6, miny: -6, maxy: 6, step: 1, items: [FIG.ellipse({ cx: 0, cy: 0, a: 4, b: 5, dots: [{ p: [0, -3], c: "#c08a2e", t: "focus" }, { p: [0, 3], c: "#c08a2e" }, { p: [0, -5], c: "#0b4f4a" }, { p: [0, 5], c: "#0b4f4a" }] }), FIG.text([0, 5.6], "the major axis is vertical", "#22302d", 0, 0)] }),
+    figCap: "The larger denominator is under y², so the foci lie on the y-axis at (0, ±3).",
     o: ["$(0, \\pm 3)$", "$(\\pm 3, 0)$", "$(0, \\pm 5)$", "$(\\pm 4, 0)$"],
     a: 0,
     e: "The larger denominator, 25, is under $y^{2}$, so the major axis is vertical and the foci lie on the $y$-axis. $c^{2} = 25 - 16 = 9$, so $c = 3$ and the foci are $(0, \\pm 3)$."
   },
   {
     q: "The centre of the ellipse $\\dfrac{(x - 2)^{2}}{9} + \\dfrac{(y + 1)^{2}}{4} = 1$ is",
+    fig: FIG.frame({ minx: -3, maxx: 7, miny: -4, maxy: 3, step: 1, items: [FIG.ellipse({ cx: 2, cy: -1, a: 3, b: 2, dots: [{ p: [2, -1], c: "#0b4f4a", t: "centre (2, −1)" }] })] }),
+    figCap: "The centre is the point that makes both brackets zero: (2, −1).",
     o: ["$(2, -1)$", "$(-2, 1)$", "$(2, 1)$", "$(-2, -1)$"],
     a: 0,
     e: "The shifted form is $\\dfrac{(x - h)^{2}}{a^{2}} + \\dfrac{(y - k)^{2}}{b^{2}} = 1$ with centre $(h, k)$. Matching gives $h = 2$ and $k = -1$."
@@ -50,6 +56,8 @@ window.QUIZZES.ch10 = [
   },
   {
     q: "The vertices of the ellipse $\\dfrac{x^{2}}{36} + \\dfrac{y^{2}}{16} = 1$ are",
+    fig: FIG.frame({ minx: -8, maxx: 8, miny: -6, maxy: 6, step: 2, items: [FIG.ellipse({ cx: 0, cy: 0, a: 6, b: 4, dots: [{ p: [-6, 0], c: "#0b4f4a", t: "(−6, 0)" }, { p: [6, 0], c: "#0b4f4a" }, { p: [-4.472, 0], c: "#c08a2e", t: "focus" }, { p: [4.472, 0], c: "#c08a2e" }] }), FIG.text([0, 5.2], "a = 6, b = 4, c = 2√5", "#22302d", 0, 0)] }),
+    figCap: "The vertices are the ends of the major axis at (±6, 0), with the foci inside them at ±2√5.",
     o: ["$(\\pm 6, 0)$", "$(\\pm 4, 0)$", "$(0, \\pm 6)$", "$(0, \\pm 4)$"],
     a: 0,
     e: "The larger denominator 36 is under $x^{2}$, so the major axis is horizontal and $a = 6$. The vertices are the ends of the major axis: $(\\pm 6, 0)$. The points $(0, \\pm 4)$ are the co-vertices."

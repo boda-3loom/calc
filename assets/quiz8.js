@@ -2,18 +2,24 @@ window.QUIZZES = window.QUIZZES || {};
 window.QUIZZES.ch8 = [
   {
     q: "The centre of the circle $x^{2} + y^{2} - 6x + 4y - 12 = 0$ is",
+    fig: FIG.frame({ minx: -3, maxx: 9, miny: -8, maxy: 3, step: 1, items: [FIG.circle({ cx: 3, cy: -2, r: 5, radiusTo: [8, -2], radiusLabel: "r = 5", centreLabel: "(3, −2)" })] }),
+    figCap: "Completing the square gives centre (3, −2) and radius 5.",
     o: ["$(3, -2)$", "$(-3, 2)$", "$(6, -4)$", "$(3, 2)$"],
     a: 0,
     e: "In the general form the centre is $(-g, -f)$, and here $2g = -6$ so $g = -3$, and $2f = 4$ so $f = 2$. Hence the centre is $(3, -2)$."
   },
   {
     q: "The radius of that same circle is",
+    fig: FIG.frame({ minx: -3, maxx: 9, miny: -8, maxy: 3, step: 1, items: [FIG.circle({ cx: 3, cy: -2, r: 5, radiusTo: [6.5, -2], radiusLabel: "r = 5", centreLabel: "(3, −2)" })] }),
+    figCap: "The same circle: the radius comes from √(g² + f² − c) = √(9 + 4 + 12) = 5.",
     o: ["$5$", "$\\sqrt{12}$", "$25$", "$\\sqrt{13}$"],
     a: 0,
     e: "$r = \\sqrt{g^{2} + f^{2} - c} = \\sqrt{9 + 4 + 12} = \\sqrt{25} = 5$."
   },
   {
     q: "The tangent to $x^{2} + y^{2} = 25$ at $(3, 4)$ is",
+    fig: FIG.frame({ minx: -7, maxx: 7, miny: -7, maxy: 7, step: 2, items: [FIG.circle({ cx: 0, cy: 0, r: 5, centre: false }), FIG.line({ m: -0.75, b: 6.25, minx: -7, maxx: 7 }), FIG.dashed([0, 0], [3, 4], "#c08a2e"), FIG.dot([3, 4], "#c08a2e"), FIG.text([3, 4], "(3, 4)", "#c08a2e", 0, -0.9), FIG.text([-6.4, 5.6], "3x + 4y = 25", "#0f766e", 0, 0)] }),
+    figCap: "The radius to (3, 4) is perpendicular to the tangent, which is why the tangent is 3x + 4y = 25.",
     o: ["$3x + 4y = 25$", "$4x + 3y = 25$", "$3x - 4y = 25$", "$x + y = 7$"],
     a: 0,
     e: "By the $T = 0$ rule, $xx_{1} + yy_{1} = 25$ becomes $3x + 4y = 25$. Check the slope: the radius has slope $\\dfrac{4}{3}$, so the tangent has slope $-\\dfrac{3}{4}$, which is what $3x + 4y = 25$ gives."
@@ -44,12 +50,16 @@ window.QUIZZES.ch8 = [
   },
   {
     q: "The length of the tangent from $(4, 5)$ to the circle $x^{2} + y^{2} = 16$ is",
+    fig: FIG.frame({ minx: -5, maxx: 7, miny: -5, maxy: 7, step: 1, items: [FIG.circle({ cx: 0, cy: 0, r: 4, centre: false }), FIG.dot([4, 5], "#b0392f"), FIG.text([4, 5], "(4, 5)", "#b0392f", 0, -0.9), FIG.dashed([4, 5], [2.9, 2.75], "#0f766e", "5", [3.7, 4.2])] }),
+    figCap: "The tangent length is √(4² + 5² − 4²) = 5, drawn from (4, 5) to the point where it touches.",
     o: ["$5$", "$3$", "$\\sqrt{41}$", "$4$"],
     a: 0,
     e: "$L = \\sqrt{x_{1}^{2} + y_{1}^{2} - r^{2}} = \\sqrt{16 + 25 - 16} = \\sqrt{25} = 5$. The point is outside because $16 + 25 > 16$."
   },
   {
     q: "The circle $x^{2} + y^{2} - 4x = 0$ passes through",
+    fig: FIG.frame({ minx: -1, maxx: 5, miny: -3, maxy: 3, step: 1, items: [FIG.circle({ cx: 2, cy: 0, r: 2, radiusTo: [2, 2], radiusLabel: "r = 2", centreLabel: "(2, 0)" })] }),
+    figCap: "The circle with centre (2, 0) and radius 2 passes through the origin.",
     o: ["the origin", "$(4, 4)$", "$(0, 4)$", "$(2, 2)$"],
     a: 0,
     e: "Substituting $(0, 0)$ gives $0 + 0 - 0 = 0$, so the origin is on the circle. The centre is $(2, 0)$ and the radius 2, so the circle touches the $y$-axis at the origin."
