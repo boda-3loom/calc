@@ -36,6 +36,12 @@ window.CONTENT.chapters.push({
         "ولازم معامل x² يساوي معامل y² ومفيش حد xy، وإلا المعادلة مش دائرة."
       ]
     },
+    { t: "fig",
+      svg: FIG.frame({ minx: -3, maxx: 9, miny: -8, maxy: 4, step: 1,
+        items: [
+          FIG.circle({ cx: 3, cy: -2, r: 5, radiusTo: [6, 2], radiusLabel: "r = 5", centreLabel: "(3, −2)" })
+        ] }),
+      cap: "The circle x² + y² − 6x + 4y − 12 = 0, with centre (3, −2) and radius 5. The dashed segment is the radius, and every tangent at the marked point is perpendicular to it." },
     { t: "h", x: "2) The tangent at a point on the circle" },
     {
       t: "p",
@@ -52,6 +58,17 @@ window.CONTENT.chapters.push({
         "The $T = 0$ rule gives the same line in one line: $3x + 4y = 25$."
       ]
     },
+    { t: "fig",
+      svg: FIG.frame({ minx: -6, maxx: 6, miny: -6, maxy: 6, step: 1,
+        items: [
+          FIG.circle({ cx: 0, cy: 0, r: 5, centre: false }),
+          FIG.line({ m: -0.75, b: 6.25, minx: -6, maxx: 6 }),
+          FIG.dashed([0, 0], [3, 4], "#c08a2e"),
+          FIG.dot([3, 4], "#c08a2e"),
+          FIG.text([3, 4], "(3, 4)", "#c08a2e", 0, -0.8),
+          FIG.text([-5.4, 5.2], "3x + 4y = 25", "#0f766e", 0, 0)
+        ] }),
+      cap: "The line 3x + 4y = 25 touching x² + y² = 25 at (3, 4). The dashed radius and the line meet at a right angle, and the distance from the centre to the line is exactly 5." },
     { t: "h", x: "3) When a line touches a circle" },
     {
       t: "p", x: "A line is a tangent exactly when the perpendicular distance from the centre to the line equals the radius. That single condition replaces the whole discriminant argument, and it is the fastest way to find the unknown in a tangency question."
@@ -73,6 +90,16 @@ window.CONTENT.chapters.push({
       x: "From a point $P(x_{1}, y_{1})$ outside the circle the tangent length is found from the right triangle formed with the radius: the tangent, the radius and the line to the centre. So it is the square root of the power of the point."
     },
     { t: "f", x: "$L = \\sqrt{x_{1}^{2} + y_{1}^{2} + 2gx_{1} + 2fy_{1} + c}$" },
+    { t: "fig",
+      svg: FIG.frame({ minx: -5, maxx: 5, miny: -5, maxy: 5, step: 1,
+        items: [
+          FIG.circle({ cx: 0, cy: 0, r: 2.828, centre: false }),
+          FIG.line({ m: 1, b: 4, minx: -5, maxx: 5 }),
+          FIG.dot([-2, 2], "#c08a2e"),
+          FIG.text([-2, 2], "contact", "#c08a2e", 1, -0.8),
+          FIG.text([2.2, 4.6], "y = x + 4", "#0f766e", 0, 0)
+        ] }),
+      cap: "The line y = x + 4 touching the circle x² + y² = 8. The tangency condition |c| / √2 = 2√2 gives c = ±4, and the contact point here is (−2, 2)." },
     { t: "h", x: "5) Two circles, and the orthogonal condition" },
     {
       t: "p",

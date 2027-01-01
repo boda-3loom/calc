@@ -42,6 +42,14 @@ window.CONTENT.chapters.push({
         "Check against the roots: the sum of the slopes should be $-\\dfrac{2h}{b} = -\\dfrac{1}{-1} = 1$, and $3 + (-2) = 1$. The product should be $\\dfrac{a}{b} = \\dfrac{6}{-1} = -6$, and $3 \\times (-2) = -6$."
       ]
     },
+    { t: "fig",
+      svg: FIG.frame({ minx: -3, maxx: 3, miny: -6, maxy: 6, step: 1,
+        items: [
+          FIG.pair({ minx: -3, maxx: 3, lines: [{ m: 3 }, { m: -2 }] }),
+          FIG.text([1.6, 5.2], "y = 3x", "#0f766e", 0, 0),
+          FIG.text([2.1, -4.6], "y = −2x", "#0f766e", 0, 0)
+        ] }),
+      cap: "The pair of lines 6x² + xy − y² = 0, which factors as (3x − y)(2x + y) = 0. Both pass through the origin, and their slopes 3 and −2 satisfy the sum and product the coefficients predict." },
     { t: "h", x: "3) The angle between the two lines" },
     {
       t: "p",
@@ -77,6 +85,14 @@ window.CONTENT.chapters.push({
       t: "note",
       x: "In the general equation the middle coefficient is written $2h$, not $h$. Reading $h$ as the coefficient itself is the commonest mistake in this lecture, and it changes every answer."
     },
+    { t: "fig",
+      svg: FIG.frame({ minx: -4, maxx: 4, miny: -4, maxy: 4, step: 1,
+        items: [
+          FIG.pair({ minx: -4, maxx: 4, lines: [{ m: 3.732, c: "#0f766e" }, { m: 0.268, c: "#c08a2e" }] }),
+          FIG.text([2.4, 3.2], "slope 2 + √3", "#0f766e", 0, 0),
+          FIG.text([3.0, 0.4], "slope 2 − √3", "#c08a2e", 0, 0)
+        ] }),
+      cap: "The pair x² − 4xy + y² = 0, whose slopes are 2 ± √3. The angle between them is 60°, which is what the formula 2√(h² − ab) / |a + b| gives." },
     { t: "h", x: "5) The general second-degree equation" },
     {
       t: "p",

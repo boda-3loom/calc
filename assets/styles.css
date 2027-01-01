@@ -850,3 +850,9 @@ i.ar{font-style:normal;font-family:"Cairo","Segoe UI",Tahoma,sans-serif}
 .course-name .cn-en{font-family:"Inter","Cairo",sans-serif;font-weight:800;font-size:clamp(23px,3.1vw,33px);color:var(--teal-deep);line-height:1.25;letter-spacing:-.2px}
 .course-name .cn-ar{font-family:"Cairo","Segoe UI",Tahoma,sans-serif;font-weight:700;font-size:clamp(19px,2.5vw,26px);color:var(--teal);line-height:1.5}
 .course-name:after{margin-top:12px}
+
+/* ---------- figures ---------- */
+.fig{margin:20px 0;background:#fbfaf5;border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+.fig svg{width:100%;height:auto;display:block;max-height:360px}
+.fig figcaption{font-size:13.5px;line-height:1.6;color:var(--ink-soft);margin-top:8px;text-align:center}
+@media (max-width:640px){.fig svg{max-height:280px}.fig figcaption{font-size:12.5px}}

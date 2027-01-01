@@ -237,6 +237,10 @@
         });
         ex.appendChild(sol);
         box.appendChild(ex);
+      } else if (b.t === "fig") {
+        var fg = el("figure", "fig");
+        fg.innerHTML = b.svg + (b.cap ? '<figcaption>' + fmt(b.cap) + "</figcaption>" : "");
+        box.appendChild(fg);
       } else if (b.t === "table") {
         var wrap = el("div", "scroll-x");
         var tb = el("table", "data");
@@ -991,6 +995,7 @@
   function fqPartCount(part) {
     var answered = 0, correct = 0;
     part.qs.forEach(function (q) {
+      if (!q.o) return;
       var v = fqAnswers[fqKey(part.id, q.n)];
       if (v != null) { answered++; if (fqRight(q).indexOf(v) >= 0) correct++; }
     });
@@ -1074,6 +1079,23 @@
         var item = el("div", "qitem");
         item.appendChild(el("div", "qtxt", '<span class="qn">' + esc(q.n) + ".</span>" + fmt(q.q)));
         if (q.tbl) item.appendChild(fqTable(q.tbl));
+
+        if (!q.o) {
+          var wbtn = el("button", "btn btn-line wq-toggle", "عرض الإجابة · Show the answer");
+          wbtn.type = "button";
+          var sol = el("div", "wq-sol");
+          sol.style.display = "none";
+          sol.appendChild(renderBlocks(q.sol || []));
+          wbtn.addEventListener("click", function () {
+            var open = sol.style.display !== "none";
+            sol.style.display = open ? "none" : "block";
+            wbtn.textContent = open ? "عرض الإجابة · Show the answer" : "إخفاء الإجابة · Hide the answer";
+          });
+          item.appendChild(wbtn);
+          item.appendChild(sol);
+          box.appendChild(item);
+          return;
+        }
 
         var optsBox = el("div", "opts");
         var exp = el("div", "exp");

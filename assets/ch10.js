@@ -58,11 +58,31 @@ window.CONTENT.chapters.push({
         "وخد بالك: في القطع الناقص c² = a² − b² (فرق)، وفي القطع الزائد c² = a² + b² (جمع)."
       ]
     },
+    { t: "fig",
+      svg: FIG.frame({ minx: -7, maxx: 7, miny: -5, maxy: 5, step: 1,
+        items: [
+          FIG.ellipse({ cx: 0, cy: 0, a: 5, b: 3, dots: [
+            { p: [-4, 0], c: "#c08a2e", t: "focus" }, { p: [4, 0], c: "#c08a2e" },
+            { p: [-5, 0], c: "#0b4f4a", t: "vertex" }, { p: [5, 0], c: "#0b4f4a" }
+          ] }),
+          FIG.text([0, 3.6], "a = 5, b = 3, c = 4", "#22302d", 0, 0)
+        ] }),
+      cap: "The ellipse x²/25 + y²/9 = 1: vertices at (±5, 0), foci at (±4, 0), major axis horizontal of length 10 and minor axis 6. The foci sit inside the vertices, as they always do." },
     { t: "h", x: "3) The eccentricity" },
     {
       t: "p",
       x: "The eccentricity measures how far the ellipse is from a circle. It is always between 0 and 1: at $e = 0$ the two foci coincide at the centre and the ellipse is a circle, and as $e$ approaches 1 the ellipse stretches out towards a segment. For every point on the ellipse the ratio of the distance to a focus to the distance to the corresponding directrix is exactly $e$."
     },
+    { t: "fig",
+      svg: FIG.frame({ minx: -6, maxx: 6, miny: -6, maxy: 6, step: 1,
+        items: [
+          FIG.ellipse({ cx: 0, cy: 0, a: 4, b: 5, dots: [
+            { p: [0, -3], c: "#c08a2e", t: "focus" }, { p: [0, 3], c: "#c08a2e" },
+            { p: [0, -5], c: "#0b4f4a", t: "vertex" }, { p: [0, 5], c: "#0b4f4a" }
+          ] }),
+          FIG.text([0, 5.8], "a = 4, b = 5, c = 3", "#22302d", 0, 0)
+        ] }),
+      cap: "The ellipse x²/16 + y²/25 = 1, where the larger number is under y², so the major axis is vertical: vertices at (0, ±5) and foci at (0, ±3)." },
     { t: "h", x: "4) The shifted ellipse" },
     {
       t: "p",
@@ -79,6 +99,17 @@ window.CONTENT.chapters.push({
         "= vertices $(2 \\pm 3, -1)$, that is $(5, -1)$ and $(-1, -1)$, and foci $(2 \\pm \\sqrt{5}, -1)$."
       ]
     },
+    { t: "fig",
+      svg: FIG.frame({ minx: -2, maxx: 6, miny: -4, maxy: 3, step: 1,
+        items: [
+          FIG.ellipse({ cx: 2, cy: -1, a: 3, b: 2, dots: [
+            { p: [2 - 2.236, -1], c: "#c08a2e", t: "focus" }, { p: [2 + 2.236, -1], c: "#c08a2e" },
+            { p: [-1, -1], c: "#0b4f4a", t: "vertex" }, { p: [5, -1], c: "#0b4f4a" }
+          ] }),
+          FIG.dot([2, -1], "#0b4f4a"),
+          FIG.text([2, -1], "centre (2, −1)", "#0b4f4a", 0, 1.6)
+        ] }),
+      cap: "The shifted ellipse (x − 2)²/9 + (y + 1)²/4 = 1: centre (2, −1), vertices at (5, −1) and (−1, −1), and foci at (2 ± √5, −1)." },
     { t: "h", x: "5) Writing the equation from the data" },
     {
       t: "p",

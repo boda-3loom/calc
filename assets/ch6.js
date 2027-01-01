@@ -87,18 +87,44 @@ window.CONTENT.chapters.push({
         "Check with $B$: $2(3) - 1 = 5$. Correct."
       ]
     },
+    { t: "fig",
+      svg: FIG.frame({ minx: -1, maxx: 6, miny: -2, maxy: 7, step: 1,
+        items: [
+          FIG.line({ m: 2, b: -1, minx: -1, maxx: 6, from: [1, 1], to: [3, 5] }),
+          FIG.text([3.2, 5.3], "slope = 2", "#c08a2e", 0, 0)
+        ] }),
+      cap: "The line through (1, 1) and (3, 5): the run is 2 and the rise is 4, so the slope is 2 and the equation is y = 2x − 1." },
     { t: "h", x: "5) Parallel and perpendicular lines" },
     { t: "f", x: "parallel: $m_{1} = m_{2}$ $\\qquad$ perpendicular: $m_{1}m_{2} = -1$" },
     {
       t: "p",
       x: "For perpendicular lines the second slope is the negative reciprocal of the first, so a line perpendicular to one of slope $\\dfrac{2}{3}$ has slope $-\\dfrac{3}{2}$. In the general form $ax + by + c = 0$ the slope is $-\\dfrac{a}{b}$, which makes both conditions quick to check."
     },
+    { t: "fig",
+      svg: FIG.frame({ minx: -3, maxx: 5, miny: -3, maxy: 5, step: 1,
+        items: [
+          FIG.line({ m: 2/3, b: 0.5, minx: -3, maxx: 5 }),
+          FIG.line({ m: -3/2, b: 1, minx: -3, maxx: 5 }),
+          FIG.text([3.1, 2.6], "slope 2/3", "#0f766e", 0, 0),
+          FIG.text([1.1, 2.4], "slope −3/2", "#0f766e", 0, 0)
+        ] }),
+      cap: "Two perpendicular lines. The slopes 2/3 and −3/2 multiply to −1, which is the whole test for perpendicularity." },
     { t: "h", x: "6) The angle between two lines" },
     { t: "f", x: "$\\tan\\theta = \\left|\\dfrac{m_{2} - m_{1}}{1 + m_{1}m_{2}}\\right|$" },
     {
       t: "p",
       x: "The absolute value gives the acute angle, which is the one usually asked for. If the denominator vanishes the lines are perpendicular and the angle is $90^{\\circ}$; if the numerator vanishes they are parallel and the angle is zero."
     },
+    { t: "fig",
+      svg: FIG.frame({ minx: -1, maxx: 5, miny: -1, maxy: 4.5, step: 1,
+        items: [
+          FIG.line({ m: -0.75, b: 2.5, minx: -1, maxx: 5 }),
+          FIG.dot([1, 2], "#b0392f"),
+          FIG.text([1, 2], "P(1, 2)", "#b0392f", 0, -0.8),
+          FIG.dashed([1, 2], [0.88, 1.84], "#c08a2e"),
+          FIG.text([0.4, 2.1], "d = 1/5", "#c08a2e", 0, 0)
+        ] }),
+      cap: "The perpendicular distance from P(1, 2) to the line 3x + 4y = 10. The distance formula gives 1/5, and the perpendicular is the shortest segment from the point to the line." },
     { t: "h", x: "7) The distance from a point to a line" },
     {
       t: "p",

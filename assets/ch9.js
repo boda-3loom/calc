@@ -61,6 +61,17 @@ window.CONTENT.chapters.push({
         "والرقم اللي مضروب في الحد الخطي هو 4a مش a، وطول الوتر البؤري (Latus Rectum) = 4a."
       ]
     },
+    { t: "fig",
+      svg: FIG.frame({ minx: -5, maxx: 10, miny: -7, maxy: 7, step: 2,
+        items: [
+          FIG.parabola({ a: 3, tMax: 1.55 }),
+          FIG.dot([3, 0], "#c08a2e"),
+          FIG.text([3, 0], "focus (3, 0)", "#c08a2e", 0, -0.9),
+          FIG.dashed([-3, -6], [-3, 6], "#b0392f", "x = −3", [-3, 5.4]),
+          FIG.seg([3, -6], [3, 6], "#c08a2e"),
+          FIG.text([4.2, 5.4], "latus rectum = 12", "#c08a2e", 0, 0)
+        ] }),
+      cap: "The parabola y² = 12x: focus (3, 0), directrix x = −3, and the latus rectum through the focus with length 4a = 12." },
     { t: "h", x: "3) The shifted parabola" },
     {
       t: "p",
@@ -76,10 +87,30 @@ window.CONTENT.chapters.push({
         "= focus $(-1 + 2,\\, 2) = (1, 2)$, directrix $x = -1 - 2 = -3$."
       ]
     },
+    { t: "fig",
+      svg: FIG.frame({ minx: -4, maxx: 6, miny: -1, maxy: 6, step: 1,
+        items: [
+          FIG.parabola({ a: 2, shift: [-1, 2], tMax: 1.4 }),
+          FIG.dot([-1, 2], "#0b4f4a"),
+          FIG.text([-1, 2], "vertex (−1, 2)", "#0b4f4a", 0, 1.7),
+          FIG.dot([1, 2], "#c08a2e"),
+          FIG.text([1, 2], "focus (1, 2)", "#c08a2e", 0, -0.9),
+          FIG.dashed([-3, -1], [-3, 6], "#b0392f", "x = −3", [-3, 5.2])
+        ] }),
+      cap: "The shifted parabola (y − 2)² = 8(x + 1): vertex (−1, 2), focus (1, 2) two units to its right, and directrix x = −3 two units to its left." },
     {
       t: "note",
       x: "Read the sign of the bracket carefully. In $(y - 2)^{2}$ the vertex $y$ is $+2$, and in $(x + 1)^{2}$ the vertex $x$ is $-1$. The bracket is always minus the coordinate."
     },
+    { t: "fig",
+      svg: FIG.frame({ minx: -4, maxx: 4, miny: -6, maxy: 4, step: 1,
+        items: [
+          FIG.parabola({ a: 2, vertical: true, flipY: true, tMax: 1.4 }),
+          FIG.dot([0, -2], "#c08a2e"),
+          FIG.text([0, -2], "focus (0, −2)", "#c08a2e", 0, 1.6),
+          FIG.dashed([-4, 2], [4, 2], "#b0392f", "y = 2", [3.2, 2.5])
+        ] }),
+      cap: "The parabola x² = −8y opens downwards: focus (0, −2) and directrix y = 2, each at distance a = 2 from the vertex." },
     { t: "h", x: "4) Finding the equation from the geometry" },
     {
       t: "p",
