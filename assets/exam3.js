@@ -58,6 +58,8 @@
   {
     ch: "geo",
     q: "The slopes of the two lines $6x^{2} - 5xy + y^{2} = 0$ are",
+    fig: FIG.frame({ minx: -3, maxx: 3, miny: -6, maxy: 6, step: 1, items: [FIG.pair({ minx: -3, maxx: 3, lines: [{ m: 3 }, { m: 2, c: "#c08a2e" }] }), FIG.text([1.3, 4.4], "y = 3x", "#0f766e", 0, 0), FIG.text([1.9, 3.4], "y = 2x", "#c08a2e", 0, 0)] }),
+    figCap: "The pair 6x² − 5xy + y² = 0 separates into the two lines y = 3x and y = 2x.",
     o: ["$3$ and $2$", "$\\dfrac{1}{3}$ and $\\dfrac{1}{2}$", "$-3$ and $-2$", "$3$ and $-2$"],
     a: 0,
     e: "Factor: $(3x - y)(2x - y) = 0$, so the lines are $y = 3x$ and $y = 2x$. The slopes are 3 and 2. Check with the coefficients: their sum should be $-\\dfrac{2h}{b} = \\dfrac{5}{1} = 5$, and $3 + 2 = 5$."
@@ -65,6 +67,8 @@
   {
     ch: "geo",
     q: "The acute angle between the lines $x^{2} - 7xy + 12y^{2} = 0$ has $\\tan\\theta$ equal to",
+    fig: FIG.frame({ minx: -4, maxx: 4, miny: -4, maxy: 4, step: 1, items: [FIG.pair({ minx: -4, maxx: 4, lines: [{ m: 0.333, c: "#0f766e" }, { m: 0.25, c: "#c08a2e" }] }), FIG.text([2.6, 1.3], "slope 1/3", "#0f766e", 0, 0), FIG.text([2.9, 0.5], "slope 1/4", "#c08a2e", 0, 0)] }),
+    figCap: "The two lines are close together, which is why the angle is small: tan θ = 1/13.",
     o: ["$\\dfrac{1}{13}$", "$\\dfrac{1}{7}$", "$\\dfrac{5}{13}$", "$\\dfrac{7}{13}$"],
     a: 0,
     e: "Here $a = 1$, $b = 12$ and $2h = -7$, so $h = -\\dfrac{7}{2}$. Then $\\tan\\theta = \\dfrac{2\\sqrt{h^{2} - ab}}{|a + b|} = \\dfrac{2\\sqrt{\\frac{49}{4} - 12}}{13} = \\dfrac{2 \\cdot \\frac{1}{2}}{13} = \\dfrac{1}{13}$."

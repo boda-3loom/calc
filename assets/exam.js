@@ -142,6 +142,8 @@ window.EXAM = [
   {
     ch: "geo",
     q: "The distance between $(2, 3)$ and $(5, 7)$ is",
+    fig: FIG.frame({ minx: 0, maxx: 7, miny: 1, maxy: 9, step: 1, items: [FIG.seg([2, 3], [5, 7], "#0f766e"), FIG.dot([2, 3], "#0b4f4a"), FIG.dot([5, 7], "#0b4f4a"), FIG.text([2, 3], "A(2, 3)", "#0b4f4a", 1, -0.8), FIG.text([5, 7], "B(5, 7)", "#0b4f4a", 0, -0.8), FIG.dashed([2, 3], [5, 3], "#c08a2e"), FIG.dashed([5, 3], [5, 7], "#c08a2e"), FIG.text([3.5, 3], "3", "#c08a2e", 0.5, 1.3), FIG.text([5, 5], "4", "#c08a2e", 0, 0)] }),
+    figCap: "The two points with the run of 3 and the rise of 4, so the distance is 5.",
     o: ["$5$", "$7$", "$\\sqrt{7}$", "$4$"],
     a: 0,
     e: "$d = \\sqrt{(5 - 2)^{2} + (7 - 3)^{2}} = \\sqrt{9 + 16} = 5$."
@@ -149,6 +151,8 @@ window.EXAM = [
   {
     ch: "geo",
     q: "The midpoint of the segment joining $(1, 4)$ and $(5, -2)$ is",
+    fig: FIG.frame({ minx: 0, maxx: 7, miny: -4, maxy: 6, step: 1, items: [FIG.seg([1, 4], [5, -2], "#0f766e"), FIG.dot([1, 4], "#0b4f4a"), FIG.dot([5, -2], "#0b4f4a"), FIG.dot([3, 1], "#c08a2e"), FIG.text([3, 1], "midpoint (3, 1)", "#c08a2e", 0, -0.8), FIG.text([1, 4], "(1, 4)", "#0b4f4a", 1, -0.8), FIG.text([5, -2], "(5, −2)", "#0b4f4a", 0, 1.4)] }),
+    figCap: "The midpoint is the average of the coordinates, and it sits on the segment.",
     o: ["$(3, 1)$", "$(6, 2)$", "$(3, 2)$", "$(2, 3)$"],
     a: 0,
     e: "Average the coordinates: $\\left(\\dfrac{1 + 5}{2}, \\dfrac{4 - 2}{2}\\right) = (3, 1)$."
@@ -156,6 +160,8 @@ window.EXAM = [
   {
     ch: "geo",
     q: "The slope of the line $2x - 3y + 6 = 0$ is",
+    fig: FIG.frame({ minx: -5, maxx: 4, miny: -2, maxy: 5, step: 1, items: [FIG.line({ m: 2/3, b: 2, minx: -5, maxx: 4 }), FIG.text([1.2, 3.4], "slope 2/3", "#c08a2e", 0, 0), FIG.text([-4.6, 2.4], "y-intercept 2", "#0b4f4a", 0, 0)] }),
+    figCap: "Solving for y gives y = (2/3)x + 2, so the slope is 2/3 and the intercept is 2.",
     o: ["$\\dfrac{2}{3}$", "$-\\dfrac{2}{3}$", "$\\dfrac{3}{2}$", "$2$"],
     a: 0,
     e: "Solve for $y$: $y = \\dfrac{2}{3}x + 2$, so the slope is $\\dfrac{2}{3}$. In the general form the slope is $-\\dfrac{a}{b} = -\\dfrac{2}{-3} = \\dfrac{2}{3}$."
@@ -170,6 +176,8 @@ window.EXAM = [
   {
     ch: "geo",
     q: "The equation of the line through $(2, -1)$ with slope $3$ is",
+    fig: FIG.frame({ minx: 0, maxx: 4, miny: -3, maxy: 5, step: 1, items: [FIG.line({ m: 3, b: -7, minx: 0, maxx: 4, from: [2, -1], to: [3, 2] }), FIG.dot([2, -1], "#b0392f"), FIG.text([2, -1], "(2, −1)", "#b0392f", 1, 1.4)] }),
+    figCap: "The line through (2, −1) with slope 3: the run of 1 lifts it by 3.",
     o: ["$y + 1 = 3(x - 2)$", "$y - 1 = 3(x + 2)$", "$y = 3x + 1$", "$y + 1 = 3(x + 2)$"],
     a: 0,
     e: "Point-slope form is $y - y_{1} = m(x - x_{1})$, and $y_{1} = -1$, so the left side is $y + 1$ and the right is $3(x - 2)$."
@@ -184,6 +192,8 @@ window.EXAM = [
   {
     ch: "geo",
     q: "The angle between the lines $y = x$ and $y = -x$ is",
+    fig: FIG.frame({ minx: -3, maxx: 3, miny: -3, maxy: 3, step: 1, items: [FIG.pair({ minx: -3, maxx: 3, lines: [{ m: 1 }, { m: -1, c: "#c08a2e" }] }), FIG.text([2.2, 2.2], "y = x", "#0f766e", 0, 0), FIG.text([2.2, -2.2], "y = −x", "#c08a2e", 0, 0)] }),
+    figCap: "The two lines meet at a right angle, which is what the slopes 1 and −1 multiply to.",
     o: ["$90^{\\circ}$", "$45^{\\circ}$", "$0^{\\circ}$", "$60^{\\circ}$"],
     a: 0,
     e: "The slopes are 1 and $-1$, and their product is $-1$, so the lines are perpendicular and the angle is $90^{\\circ}$."
@@ -191,6 +201,8 @@ window.EXAM = [
   {
     ch: "geo",
     q: "The circle $x^{2} + y^{2} - 8x + 6y = 0$ has",
+    fig: FIG.frame({ minx: -2, maxx: 10, miny: -9, maxy: 3, step: 1, items: [FIG.circle({ cx: 4, cy: -3, r: 5, radiusTo: [7, 1], radiusLabel: "r = 5", centreLabel: "(4, −3)" })] }),
+    figCap: "The circle with centre (4, −3) and radius 5, drawn from the coefficients of the equation.",
     o: ["centre $(4, -3)$ and radius $5$", "centre $(-4, 3)$ and radius $5$", "centre $(4, -3)$ and radius $25$", "centre $(8, -6)$ and radius $10$"],
     a: 0,
     e: "$2g = -8$ gives $g = -4$ and $2f = 6$ gives $f = 3$, so the centre is $(-g, -f) = (4, -3)$. The radius is $\\sqrt{16 + 9 - 0} = 5$."
@@ -198,6 +210,8 @@ window.EXAM = [
   {
     ch: "geo",
     q: "The tangent to $x^{2} + y^{2} = 13$ at the point $(2, 3)$ is",
+    fig: FIG.frame({ minx: -4, maxx: 6, miny: -4, maxy: 6, step: 1, items: [FIG.circle({ cx: 0, cy: 0, r: 3.606, centre: false }), FIG.line({ m: -2/3, b: 13/3, minx: -4, maxx: 6 }), FIG.dashed([0, 0], [2, 3], "#c08a2e"), FIG.dot([2, 3], "#c08a2e"), FIG.text([2, 3], "(2, 3)", "#c08a2e", 0, -0.8), FIG.text([3.6, 4.6], "2x + 3y = 13", "#0f766e", 0, 0)] }),
+    figCap: "The tangent at (2, 3): the radius to that point is perpendicular to the line 2x + 3y = 13.",
     o: ["$2x + 3y = 13$", "$3x + 2y = 13$", "$2x - 3y = 13$", "$x + y = 5$"],
     a: 0,
     e: "The $T = 0$ rule gives $xx_{1} + yy_{1} = 13$, so $2x + 3y = 13$. Check the point: $4 + 9 = 13$."
@@ -226,6 +240,8 @@ window.EXAM = [
   {
     ch: "geo",
     q: "The focus of the parabola $y^{2} = 16x$ is",
+    fig: FIG.frame({ minx: -6, maxx: 12, miny: -9, maxy: 9, step: 2, items: [FIG.parabola({ a: 4, tMax: 1.6 }), FIG.dot([4, 0], "#c08a2e"), FIG.text([4, 0], "focus (4, 0)", "#c08a2e", 0, -0.9), FIG.dashed([-4, -8], [-4, 8], "#b0392f", "x = −4", [-4, 7])] }),
+    figCap: "The parabola y² = 16x with a = 4: focus (4, 0) and directrix x = −4.",
     o: ["$(4, 0)$", "$(16, 0)$", "$(0, 4)$", "$(8, 0)$"],
     a: 0,
     e: "Compare with $y^{2} = 4ax$: $4a = 16$, so $a = 4$, and the parabola opens to the right. The focus is $(a, 0) = (4, 0)$ and the directrix is $x = -4$."
@@ -247,6 +263,8 @@ window.EXAM = [
   {
     ch: "geo",
     q: "For the ellipse $\\dfrac{x^{2}}{49} + \\dfrac{y^{2}}{25} = 1$, the foci are",
+    fig: FIG.frame({ minx: -9, maxx: 9, miny: -7, maxy: 7, step: 2, items: [FIG.ellipse({ cx: 0, cy: 0, a: 7, b: 5, dots: [{ p: [-4.899, 0], c: "#c08a2e", t: "focus" }, { p: [4.899, 0], c: "#c08a2e" }, { p: [-7, 0], c: "#0b4f4a" }, { p: [7, 0], c: "#0b4f4a" }] }), FIG.text([0, 6.2], "a = 7, b = 5, c = 2√6", "#22302d", 0, 0)] }),
+    figCap: "The ellipse x²/49 + y²/25 = 1: vertices at ±7 and foci at ±2√6 on the horizontal major axis.",
     o: ["$(\\pm 2\\sqrt{6}, 0)$", "$(\\pm 24, 0)$", "$(\\pm 7, 0)$", "$(0, \\pm 2\\sqrt{6})$"],
     a: 0,
     e: "$c^{2} = a^{2} - b^{2} = 49 - 25 = 24$, so $c = 2\\sqrt{6}$. The larger denominator is under $x^{2}$, so the foci are $(\\pm 2\\sqrt{6}, 0)$."
@@ -261,6 +279,8 @@ window.EXAM = [
   {
     ch: "geo",
     q: "The ellipse $\\dfrac{x^{2}}{9} + \\dfrac{y^{2}}{16} = 1$ has its foci at",
+    fig: FIG.frame({ minx: -6, maxx: 6, miny: -7, maxy: 7, step: 1, items: [FIG.ellipse({ cx: 0, cy: 0, a: 3, b: 4, dots: [{ p: [0, -2.646], c: "#c08a2e", t: "focus" }, { p: [0, 2.646], c: "#c08a2e" }, { p: [0, -4], c: "#0b4f4a" }, { p: [0, 4], c: "#0b4f4a" }] }), FIG.text([0, 6.4], "major axis vertical, c = √7", "#22302d", 0, 0)] }),
+    figCap: "The larger denominator is under y², so the major axis is vertical and the foci are at (0, ±√7).",
     o: ["$(0, \\pm \\sqrt{7})$", "$(\\pm \\sqrt{7}, 0)$", "$(0, \\pm 4)$", "$(\\pm 3, 0)$"],
     a: 0,
     e: "The larger denominator 16 is under $y^{2}$, so the major axis is vertical and the foci lie on the $y$-axis. $c^{2} = 16 - 9 = 7$, so the foci are $(0, \\pm\\sqrt{7})$."

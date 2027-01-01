@@ -201,6 +201,12 @@
   }
 
   /* ---------- content blocks ---------- */
+  function qFigure(q) {
+    if (!q || !q.fig) return null;
+    var fg = el("figure", "fig qfig");
+    fg.innerHTML = q.fig + (q.figCap ? '<figcaption>' + fmt(q.figCap) + "</figcaption>" : "");
+    return fg;
+  }
   function renderBlocks(blocks) {
     var box = el("div", "blocks");
     (blocks || []).forEach(function (b) {
@@ -283,6 +289,7 @@
     questions.forEach(function (q, qi) {
       var item = el("div", "qitem");
       item.appendChild(el("div", "qtxt", '<span class="qn">' + (qi + 1) + ".</span>" + fmt(q.q)));
+      var qf = qFigure(q); if (qf) item.appendChild(qf);
       var optsBox = el("div", "opts");
       var exp = el("div", "exp");
       var done = qGet(q) != null;
@@ -828,6 +835,7 @@
       var item = el("div", "qitem");
       item.id = "q" + (qi + 1);
       item.appendChild(el("div", "qtxt", '<span class="qn">' + (qi + 1) + ".</span>" + fmt(q.q)));
+      var qf = qFigure(q); if (qf) item.appendChild(qf);
       var box = el("div", "opts");
       var exp = el("div", "exp");
 
