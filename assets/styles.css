@@ -640,6 +640,34 @@ i.ar{font-style:normal;font-family:"Cairo","Segoe UI",Tahoma,sans-serif}
 .soon ul{margin:8px 0 0;padding-inline-start:20px}
 .soon li{font-size:14.5px;color:#5c4a22;margin:3px 0}
 
+
+/* ---------- formulas page: one card per topic, one row per rule ---------- */
+.ftopic{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:0 26px 6px;margin:0 0 26px;box-shadow:var(--shadow)}
+.ftopic-head{display:flex;align-items:flex-start;gap:14px;padding:20px 0 16px;border-bottom:2px solid var(--line)}
+.ftopic-num{flex:0 0 auto;width:34px;height:34px;border-radius:10px;background:var(--teal-deep);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px;line-height:1}
+.ftopic-txt{flex:1 1 auto;min-width:0}
+.ftopic-head h2{font-size:20px;margin:0;color:var(--teal-deep);line-height:1.3}
+.ftopic-head p{margin:5px 0 0;font-size:13.5px;color:var(--ink-soft);line-height:1.55}
+.ftopic-count{flex:0 0 auto;font-size:12px;font-weight:700;color:var(--teal-deep);background:var(--gold-soft);border:1px solid #e6d3ab;border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ftable{display:block}
+.frow{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start;padding:15px 0;border-top:1px solid var(--line)}
+.frow:first-child{border-top:0}
+.fname{font-size:14px;font-weight:700;color:var(--ink);line-height:1.55}
+.fval{font-size:15px;line-height:1.7;overflow-x:auto;padding:1px 0}
+.fnote-in{display:block;margin-top:7px;font-size:13px;color:#4a5c57;line-height:1.6}
+.ftopic .blocks{padding:6px 0 10px}
+@media (max-width:760px){
+  .ftopic{padding:0 16px 4px;border-radius:16px;margin-bottom:18px}
+  .ftopic-head{gap:10px;padding:15px 0 12px;flex-wrap:wrap}
+  .ftopic-num{width:28px;height:28px;border-radius:8px;font-size:13px}
+  .ftopic-head h2{font-size:17px}
+  .ftopic-head p{font-size:12.5px}
+  .ftopic-count{font-size:11px;padding:3px 8px}
+  .frow{grid-template-columns:1fr;gap:5px;padding:13px 0}
+  .fname{font-size:12.5px;color:var(--teal-deep);letter-spacing:.2px}
+  .fval{font-size:14.5px}
+}
+
 /* ---------- top nav with twelve chapters: wrap instead of scrolling ---------- */
 @media (min-width: 901px){
   .topbar-in{flex-wrap:wrap;row-gap:2px;padding-top:6px;padding-bottom:6px}

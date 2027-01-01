@@ -694,29 +694,52 @@
 
   function pageCapsule() {
     var head = el("section", "ch-head");
-    head.innerHTML = '<span class="kicker">Quick review</span><h1>Numbers and formulas capsule</h1><div class="en">Constants &amp; Formulas</div><p>The numbers and the short formulas that repeat in the problems, gathered in one place. The full rule book is on the Formulas and constants page.</p>';
+    head.innerHTML = '<span class="kicker">Quick review</span><h1>Numbers and formulas capsule</h1><div class="en">Constants &amp; Formulas</div><p>The numbers and the short formulas that repeat in the problems, in blocks: the constants first, then the calculus rules, the derivative table, L\'H\u00f4pital, the integration table and the geometry set. The full rule book is on the <a href="#/formulas">Formulas and constants</a> page.</p>';
     main.appendChild(head);
 
-    var body = el("section", "ch-body");
-    body.appendChild(el("h3", null, "The constants"));
-    var g1 = el("div", "cap-grid");
-    (C.capsule.constants || []).forEach(function (c) {
-      g1.appendChild(el("div", "cap", "<b>" + fmt(c.n) + "</b><code>" + fmt(c.v) + "</code>" + (c.note ? "<p style='margin:6px 0 0;font-size:13.5px;color:#4a5c57'>" + fmt(c.note) + "</p>" : "")));
-    });
-    body.appendChild(g1);
+    function fcard(title, lede, rows) {
+      var card = el("section", "ftopic");
+      var hd = el("div", "ftopic-head");
+      hd.innerHTML = '<div class="ftopic-txt"><h2>' + title + "</h2>" + (lede ? "<p>" + lede + "</p>" : "") + "</div>" +
+        '<span class="ftopic-count">' + rows.length + (rows.length === 1 ? " entry" : " entries") + "</span>";
+      card.appendChild(hd);
+      var tbl = el("div", "ftable");
+      rows.forEach(function (r) {
+        var row = el("div", "frow");
+        row.innerHTML = '<div class="fname">' + fmt(r[0]) + '</div><div class="fval">' + fmt(r[1]) +
+          (r[2] ? '<span class="fnote-in">' + fmt(r[2]) + "</span>" : "") + "</div>";
+        tbl.appendChild(row);
+      });
+      card.appendChild(tbl);
+      main.appendChild(card);
+      return card;
+    }
 
-    body.appendChild(el("h3", null, "The basic formulas"));
-    var g2 = el("div", "cap-grid");
-    (C.capsule.formulas || []).forEach(function (c) {
-      g2.appendChild(el("div", "cap", "<b>" + fmt(c.n) + "</b><code>" + fmt(c.v) + "</code>" + (c.note ? "<p style='margin:6px 0 0;font-size:13.5px;color:#4a5c57'>" + fmt(c.note) + "</p>" : "")));
+    fcard("The constants", "The numbers that turn up in the answers.", (C.capsule.constants || []).map(function (c) {
+      return [c.n, c.v, c.note || ""];
+    }));
+
+    var GROUPS = [
+      ["rules", "Calculus rules", "The differentiation rules and the identities the questions lean on."],
+      ["deriv", "The derivative table", "Every standard derivative, with the chain rule factor on the end."],
+      ["lhop", "L'H\u00f4pital's rule", "When the rule is allowed, and what to do with the other forms."],
+      ["integ", "The integration table", "The derivative table read backwards, with the constant on every line."],
+      ["geo", "The geometry set", "The straight line, the pair of lines, the circle, the parabola and the ellipse."]
+    ];
+    var all = C.capsule.formulas || [];
+    GROUPS.forEach(function (g) {
+      var rows = all.filter(function (f) { return (f.g || "geo") === g[0]; }).map(function (f) { return [f.n, f.v, f.note || ""]; });
+      if (rows.length) fcard(g[1], g[2], rows);
     });
-    body.appendChild(g2);
 
     if (C.capsule.extra) {
-      body.appendChild(el("h3", null, "Numbers to keep in your head"));
-      body.appendChild(renderBlocks(C.capsule.extra));
+      var card = el("section", "ftopic");
+      var hd = el("div", "ftopic-head");
+      hd.innerHTML = '<div class="ftopic-txt"><h2>Numbers to keep in your head</h2><p>The forms and habits that decide a mark before any working starts.</p></div>';
+      card.appendChild(hd);
+      card.appendChild(renderBlocks(C.capsule.extra));
+      main.appendChild(card);
     }
-    main.appendChild(body);
   }
 
   function pageMistakes() {
