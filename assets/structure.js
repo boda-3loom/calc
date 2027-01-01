@@ -100,5 +100,5 @@ window.STRUCTURE = {
       ]
     }
   ],
-  "chapterSection": { "ch1": "calc", "ch2": "calc", "ch3": "calc", "ch4": "calc", "ch5": "calc", "ch6": "geo", "ch7": "geo", "ch8": "geo", "ch9": "geo", "ch10": "geo" }
+  "chapterSection": { "ch1": "calc", "ch2": "calc", "ch3": "calc", "ch4": "calc", "ch5": "calc", "ch6": "geo", "ch7": "geo", "ch8": "geo", "ch9": "geo", "ch10": "geo", "calc": "calc", "geo": "geo" }
 };
