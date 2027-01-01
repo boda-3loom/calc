@@ -1,5 +1,5 @@
-window.QUIZZES = {
-  ch1: [
+window.QUIZZES = window.QUIZZES || {};
+window.QUIZZES.ch1 = [
     {
       q: "The domain of $f(x) = \\dfrac{\\sqrt{x - 4}}{x - 7}$ is",
       o: ["$[4, \\infty)$", "$[4, 7) \\cup (7, \\infty)$", "$(4, 7) \\cup (7, \\infty)$", "$\\mathbb{R} \\setminus \\{7\\}$"],
@@ -60,5 +60,4 @@ window.QUIZZES = {
       a: 2,
       e: "$\\sin(-x) = -\\sin x$, so it is odd, and every value lies in $[-1, 1]$, so it is bounded. It is not one-to-one because it repeats every $2\\pi$, and it is not increasing everywhere because it falls on part of each period."
     }
-  ]
-};
+  ];
