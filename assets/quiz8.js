@@ -25,7 +25,7 @@ window.QUIZZES.ch8 = [
     e: "Tangency means one point of contact, which happens exactly when the perpendicular distance from the centre equals the radius. A line through the centre cuts the circle twice, and distance zero is that case."
   },
   {
-    q: "The line $3x + 4y = 25$ and the circle $x^{2} + y^{2} = 25$",
+    q: "Which is true of the line $3x + 4y = 25$ and the circle $x^{2} + y^{2} = 25$?",
     o: ["the line is a tangent", "the line cuts the circle in two points", "the line misses the circle", "the line passes through the centre"],
     a: 0,
     e: "The distance from the centre $(0,0)$ to the line is $\\dfrac{25}{\\sqrt{9 + 16}} = 5$, which equals the radius. So the line touches the circle, at the point $(3, 4)$."
