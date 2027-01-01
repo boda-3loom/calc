@@ -139,13 +139,74 @@ window.CONTENT.chapters.push({
         "والنهايات المثلثية ترجع كلها لـ sin x ÷ x = 1، والنهايات الأسية ترجع لـ (1 + 1/x)^x = e. وأي صورة 1^∞ بتتحل باللوغاريتم أو بقاعدة e."
       ]
     },
-    { t: "h", x: "9) The sandwich theorem" },
+    { t: "h", x: "9) L'Hôpital's rule" },
+    {
+      t: "p",
+      x: "When substitution gives $\\dfrac{0}{0}$ or $\\dfrac{\\infty}{\\infty}$, the limit of the quotient equals the limit of the quotient of the derivatives. This is L'Hôpital's rule, and it is often faster than any algebra:"
+    },
+    { t: "f", x: "$\\lim\\limits_{x \\to a}\\dfrac{f(x)}{g(x)} = \\lim\\limits_{x \\to a}\\dfrac{f'(x)}{g'(x)}$" },
+    {
+      t: "p",
+      x: "It applies to those two forms only. If the first application still gives $\\dfrac{0}{0}$, apply it again, as many times as needed, as long as the derivatives keep existing and the denominator's derivative stays non-zero near $a$."
+    },
+    {
+      t: "table",
+      head: ["Form", "What to do before L'Hôpital"],
+      rows: [
+        ["$\\dfrac{0}{0}$ or $\\dfrac{\\infty}{\\infty}$", "Apply it directly"],
+        ["$0 \\times \\infty$", "Rewrite the product as a quotient"],
+        ["$\\infty - \\infty$", "Combine into one fraction, or rationalise"],
+        ["$1^{\\infty}$, $0^{0}$, $\\infty^{0}$", "Take $\\ln$, find the limit of the log, then exponentiate"]
+      ]
+    },
+    {
+      t: "ex",
+      title: "Example 2.5",
+      lines: [
+        "Find $\\lim\\limits_{x \\to 0}\\dfrac{\\sin x - x}{x^{3}}$.",
+        "Substitution gives $\\frac{0}{0}$. First application: $\\dfrac{\\cos x - 1}{3x^{2}}$, still $\\frac{0}{0}$.",
+        "Second: $\\dfrac{-\\sin x}{6x}$, still $\\frac{0}{0}$. Third: $\\dfrac{-\\cos x}{6}$.",
+        "= $-\\dfrac{1}{6}$."
+      ]
+    },
+    {
+      t: "ex",
+      title: "Example 2.6",
+      lines: [
+        "Find $\\lim\\limits_{x \\to 0^{+}} x\\ln x$.",
+        "This is $0 \\times \\infty$. Rewrite it as $\\dfrac{\\ln x}{1/x}$, which is $\\dfrac{\\infty}{\\infty}$.",
+        "L'Hôpital: $\\dfrac{1/x}{-1/x^{2}} = -x$, which goes to 0.",
+        "= the limit is 0."
+      ]
+    },
+    {
+      t: "ex",
+      title: "Example 2.7",
+      lines: [
+        "Find $\\lim\\limits_{x \\to 0}\\left(\\dfrac{1}{x} - \\dfrac{1}{\\sin x}\\right)$.",
+        "This is $\\infty - \\infty$, so combine: $\\dfrac{\\sin x - x}{x\\sin x}$, which is $\\dfrac{0}{0}$.",
+        "L'Hôpital twice gives $\\dfrac{-\\sin x}{2\\cos x - x\\sin x}$, which is 0 at $x = 0$.",
+        "= the limit is 0."
+      ]
+    },
+    {
+      t: "note",
+      x: "L'Hôpital is a shortcut, not a replacement for the algebra. If the derivative of the top or the bottom gets worse rather than simpler, go back to factoring or rationalising."
+    },
+    {
+      t: "ar",
+      x: [
+        "قاعدة لوبيتال: لو التعويض طلع صفر على صفر أو مالانهاية على مالانهاية، فالنهاية بتساوي نهاية مشتقة البسط على مشتقة المقام. ولو فضلت صفر على صفر نطبقها تاني.",
+        "وهي للحالتين دول بس. وأي صورة تانية لازم تتحول الأول: الضرب نحوّله كسر، والطرح نحوّله كسر واحد، والصورة 1^∞ أو 0^0 أو ∞^0 بناخد لوغاريتم الأول وبعدين نرجّع الأس."
+      ]
+    },
+    { t: "h", x: "10) The sandwich theorem" },
     {
       t: "p",
       x: "When a function is trapped between two others that share the same limit at $a$, it has that limit too. This is how $\\lim\\limits_{x \\to 0} x^{2}\\sin\\dfrac{1}{x} = 0$ is done: the sine is between $-1$ and $1$, so the whole thing is between $-x^{2}$ and $x^{2}$, and both ends go to 0."
     },
     { t: "f", x: "$g(x) \\leq f(x) \\leq h(x)$ and $\\lim\\limits_{x \\to a} g = \\lim\\limits_{x \\to a} h = L \\implies \\lim\\limits_{x \\to a} f = L$" },
-    { t: "h", x: "10) One-sided limits, and when the limit does not exist" },
+    { t: "h", x: "11) One-sided limits, and when the limit does not exist" },
     {
       t: "p",
       x: "The limit exists only when the two sides agree. Writing $x \\to a^{-}$ for from the left and $x \\to a^{+}$ for from the right:"
